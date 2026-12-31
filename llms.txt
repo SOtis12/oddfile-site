@@ -1,0 +1,21 @@
+# Oddfile
+
+> No sign-up or login required. Convert files, compress PDFs, images and videos, or remove image backgrounds for free. Files stay on your device. No uploads. Oddfile supports 252 input formats and 141 output formats, including archive creation.
+
+## Guides
+
+- [Compress PDF](https://oddfile.samuelotis.com/compress-pdf/) — Reduce a PDF’s file size while keeping text selectable and links intact. Try a target size for email or an upload limit. Your document stays on your device.
+- [Word to TXT](https://oddfile.samuelotis.com/word-to-text/) — Save a DOC, DOCX or RTF as a plain UTF-8 text file in your browser. Oddfile reads the main document without uploading it.
+- [Background removal](https://oddfile.samuelotis.com/remove-image-background/) — Turn a photo into a transparent PNG in your browser. Oddfile separates the main subject from the background on your device, with no sign-up or login.
+- [Compress images](https://oddfile.samuelotis.com/compress-image/) — Make a smaller image for a website or email. Keep its format or convert and compress it in one step, for free and without uploading it.
+- [Compress video](https://oddfile.samuelotis.com/compress-video/) — Make a short video smaller in your browser. Adjust the bitrate, resolution or frame rate and check the result against a target size.
+- [ISO extraction](https://oddfile.samuelotis.com/extract-iso-files/) — Browse an ISO file and save individual files without mounting the disc or running an installer.
+- [LZMA2 compression](https://oddfile.samuelotis.com/lzma2-compression/) — Choose XZ for a single compressed stream, 7z for passwords and folders, or TAR.XZ for a compressed folder bundle.
+- [PNG to JPEG](https://oddfile.samuelotis.com/png-to-jpeg/) — Make a JPEG copy of a PNG in the browser. This is useful for photographs or when another app requires a JPG file.
+- [Searchable PDF](https://oddfile.samuelotis.com/searchable-pdf/) — Recognize printed English text in an image or PDF. Save a searchable PDF with a text layer, or export editable plain text.
+- [Photo metadata](https://oddfile.samuelotis.com/remove-photo-metadata/) — Inspect JPEG and PNG metadata and make a clean copy locally. This can remove embedded location details, thumbnails, comments and appended data.
+- [CSV to JSON](https://oddfile.samuelotis.com/csv-to-json/) — Save table rows as a JSON array of arrays. A header row remains the first row, which preserves column order and repeated header names.
+- [Ogg audio](https://oddfile.samuelotis.com/ogg-opus-vorbis/) — An Ogg file is a container. Opus, Vorbis and FLAC describe how the sound inside it is encoded.
+- [Private watermarks](https://oddfile.samuelotis.com/private-watermark/) — Store a short, encrypted ownership credit in a JPEG, PNG, MP4, MOV, M4V, PDF or supported Office or OpenDocument copy. The file stays readable without a password.
+- [Batch renaming](https://oddfile.samuelotis.com/rename-files/) — Number a group of photos in one step or choose the names of your converted downloads. Toggle extensions in the file list independently.
+- [Text to EPUB](https://oddfile.samuelotis.com/text-to-epub/) — Make a simple e-book from a small document without uploading the file or creating an account.
