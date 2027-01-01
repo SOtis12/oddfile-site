@@ -5,6 +5,7 @@
 ## Guides
 
 - [Compress PDF](https://oddfile.samuelotis.com/compress-pdf/) — Reduce a PDF’s file size while keeping text selectable and links intact. Try a target size for email or an upload limit. Your document stays on your device.
+- [Sign PDFs, Word & images](https://oddfile.samuelotis.com/sign-documents/) — Draw your signature with a mouse, trackpad, finger or pen. Your file and signature stay in your browser. No account needed.
 - [Word to TXT](https://oddfile.samuelotis.com/word-to-text/) — Save a DOC, DOCX or RTF as a plain UTF-8 text file in your browser. Oddfile reads the main document without uploading it.
 - [Background removal](https://oddfile.samuelotis.com/remove-image-background/) — Turn a photo into a transparent PNG in your browser. Oddfile separates the main subject from the background on your device, with no sign-up or login.
 - [Compress images](https://oddfile.samuelotis.com/compress-image/) — Make a smaller image for a website or email. Keep its format or convert and compress it in one step, for free and without uploading it.
