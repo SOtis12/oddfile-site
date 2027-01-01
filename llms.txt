@@ -1,6 +1,6 @@
 # Oddfile
 
-> No sign-up or login required. Convert files, compress PDFs, images and videos, or remove image backgrounds for free. Files stay on your device. No uploads. Oddfile supports 252 input formats and 141 output formats, including archive creation.
+> No sign-up or login required. Convert files, compress PDFs, images and videos, or remove image backgrounds for free. Files and chats stay on your device. No uploads. Oddfile supports 252 input formats and 141 output formats, including archive creation.
 
 ## Guides
 
