@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src data: blob:; media-src 'self' data: blob:; font-src 'self' data: blob:; connect-src 'self' blob:; object-src 'none'; form-action 'none'; base-uri 'none'; frame-src 'none'; worker-src blob:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src data: blob:; media-src 'self' data: blob:; font-src 'self' data: blob:; connect-src 'self' blob: https://oddfile-visits-sotis.boiledlion2048.chatgpt.site/count; object-src 'none'; form-action 'none'; base-uri 'none'; frame-src 'none'; worker-src blob:">
 <meta name="theme-color" content="#b6e2ff">
 <title>Free File Converter &amp; Compressor – No Sign-Up | Oddfile</title>
 <meta name="description" content="No sign-up or login required. Convert files, compress PDFs, images and videos, or remove image backgrounds for free. Files and chats stay on your device. No uploads.">
@@ -101,10 +101,12 @@
   <h3>Your files and chats stay on your device</h3>
   <p>Choosing a file opens it in your browser. Oddfile never sends your files, filenames, metadata, converted copies or chat messages to a server. Ask Oddfile runs the AI model on your device.</p>
   <h3>What the server sees</h3>
-  <p>Your browser requests the page, tools and AI model as needed. Oddfile’s visitor counter is off on this site. GitHub Pages hosts this site and logs visitor IP addresses for security.</p>
+  <p>Your browser requests the page, tools and AI model as needed. Oddfile counts page views and daily browsers by approximate country. You can turn this off in Privacy. GitHub Pages hosts this site and logs visitor IP addresses for security. The counter runs on ChatGPT Sites. Both hosts receive standard network information such as your IP address.</p>
   <h3>When you close this tab</h3>
   <p>Your chat and unsaved results disappear. Save any copies you want to keep first. Your original files and saved downloads stay on your device.</p>
-  <h3>File extensions</h3><p>The file list can show or hide familiar extensions. Your browser remembers this preference when local storage is available. It doesn’t change your downloads or system settings.</p>
+  <h3>Anonymous visit counts</h3>
+<p>Each page load sends a two-letter country code estimated from your time zone and whether this is your browser’s first counted visit today (UTC). Your browser remembers the date and your preference. The counter stores daily totals only, without IP addresses, visitor IDs, file details or chats. It respects Do Not Track and Global Privacy Control.</p><label class="usage-control"><input class="usage-opt" type="checkbox" autocomplete="off" disabled>Include my visits in the count</label>
+<p class="caption" role="status"></p><h3>File extensions</h3><p>The file list can show or hide familiar extensions. Your browser remembers this preference when local storage is available. It doesn’t change your downloads or system settings.</p>
   <h3>What a clean copy keeps</h3><p>For JPEG and PNG, cleaning removes descriptive tags, GPS, thumbnails, comments and appended data. Image content, readable orientation and color profiles stay. A watermark embedded in JPEG image data may survive cleaning. People, text or locations visible in the picture may still identify you.</p>
   <h3>Private watermarks</h3><p>If you choose to add a private watermark, Oddfile can encrypt a short ownership credit with your password. Anyone can open the file. Only the credit requires the password. A watermark can be detected, removed or copied. Keep your original as a separate record.</p>
   <h3>How Oddfile decides</h3><p>File signatures, archive entries and text patterns help identify files. A match can be wrong and cannot establish that a file is safe. The optional command helper uses a local word embedding model to suggest tools. It only reads the instruction you enter. Ask Oddfile can load a local model for general conversation. The model receives recent conversation only. File checks and tool requests run separately. Use the separate masked fields for passwords.</p>
@@ -127,8 +129,10 @@
 <h3>Does Oddfile upload my files?</h3><p>No. Your browser downloads the tools and processes your files on this device. The server never receives your files or converted copies. Your original stays untouched. Save your copies before closing this tab.</p>
 <h3>Can the server read my chats?</h3><p>No. Ask Oddfile runs the AI model in your browser. Your questions and the AI’s replies stay on your device.</p>
 <h3>What does my browser download?</h3><p>The first question that needs SmolLM2 starts a temporary download (about 108 MB). Closing the tab clears the conversation and unloads the model. Oddfile asks your browser not to cache it, so you may need to download it again next time. You can stop the download and still convert files.</p>
-<h3>Does Oddfile count visitors?</h3><p>Oddfile’s visitor counter is off on this site. GitHub Pages hosts this site and logs visitor IP addresses for security.</p>
-<footer>
+<h3>Does Oddfile count visitors?</h3><p>Oddfile counts page views and daily browsers by approximate country. You can turn this off in Privacy. GitHub Pages hosts this site and logs visitor IP addresses for security. The counter runs on ChatGPT Sites. Both hosts receive standard network information such as your IP address.</p>
+<footer><h3>Anonymous visit counts</h3>
+<p>Each page load sends a two-letter country code estimated from your time zone and whether this is your browser’s first counted visit today (UTC). Your browser remembers the date and your preference. The counter stores daily totals only, without IP addresses, visitor IDs, file details or chats. It respects Do Not Track and Global Privacy Control.</p><label class="usage-control"><input class="usage-opt" type="checkbox" autocomplete="off" disabled>Include my visits in the count</label>
+<p class="caption" role="status"></p><script src="/assets/visits-bd1db18964dfde32.js" defer></script>
 <a href="licenses.html">Open-source credits</a></footer></section><button id="chat-launch" aria-controls="chat" aria-expanded="false"><span aria-hidden="true"></span>Ask Oddfile</button>
 <aside id="chat" role="dialog" aria-labelledby="chat-title" hidden>
   <div class="chat-top">
@@ -159,6 +163,6 @@
   </div>
   <div class="sr" role="status" id="chat-speech"></div>
 </aside>
-<script src="assets/app-7252ed9fbe9a74e9.js" defer></script>
+<script src="assets/app-4e8a22d7dd9dc335.js" defer></script>
 </body>
 </html>
