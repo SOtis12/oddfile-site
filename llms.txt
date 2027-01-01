@@ -14,6 +14,7 @@
 - [PNG to JPEG](https://oddfile.samuelotis.com/png-to-jpeg/) — Make a JPEG copy of a PNG in the browser. This is useful for photographs or when another app requires a JPG file.
 - [Searchable PDF](https://oddfile.samuelotis.com/searchable-pdf/) — Recognize printed English text in an image or PDF. Save a searchable PDF with a text layer, or export editable plain text.
 - [Photo metadata](https://oddfile.samuelotis.com/remove-photo-metadata/) — Inspect JPEG and PNG metadata and make a clean copy locally. This can remove embedded location details, thumbnails, comments and appended data.
+- [Edit photo dates](https://oddfile.samuelotis.com/edit-photo-dates/) — Fix a camera clock or add the date taken to a scan. Oddfile works in your browser and creates separate copies.
 - [CSV to JSON](https://oddfile.samuelotis.com/csv-to-json/) — Save table rows as a JSON array of arrays. A header row remains the first row, which preserves column order and repeated header names.
 - [Ogg audio](https://oddfile.samuelotis.com/ogg-opus-vorbis/) — An Ogg file is a container. Opus, Vorbis and FLAC describe how the sound inside it is encoded.
 - [Private watermarks](https://oddfile.samuelotis.com/private-watermark/) — Store a short, encrypted ownership credit in a JPEG, PNG, MP4, MOV, M4V, PDF or supported Office or OpenDocument copy. The file stays readable without a password.
